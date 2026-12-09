@@ -1,0 +1,18 @@
+# KiCad / EDA temp & backup files
+*-backups/
+*.kicad_pcb-bak
+*.kicad_sch-bak
+fp-info-cache
+*.lck
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local secrets (do not commit real OA device_key!)
+firmware/config.local.lua
