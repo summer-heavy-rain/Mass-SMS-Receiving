@@ -2,8 +2,8 @@
   "board": {
     "design_settings": {
       "defaults": {
-        "board_outline_line_width": 0.1,
-        "copper_line_width": 0.2
+        "board_outline_line_width": 0.15,
+        "copper_line_width": 0.25
       },
       "rules": {
         "min_clearance": 0.15,
@@ -25,29 +25,6 @@
         "track_width": 0.25,
         "via_diameter": 0.5,
         "via_drill": 0.3
-      },
-      {
-        "clearance": 0.2,
-        "name": "POWER",
-        "track_width": 1.2,
-        "via_diameter": 0.8,
-        "via_drill": 0.4
-      },
-      {
-        "clearance": 0.15,
-        "diff_pair_gap": 0.15,
-        "diff_pair_width": 0.22,
-        "name": "USB_DIFF_90",
-        "track_width": 0.22,
-        "via_diameter": 0.45,
-        "via_drill": 0.25
-      },
-      {
-        "clearance": 0.25,
-        "name": "RF_50OHM",
-        "track_width": 0.35,
-        "via_diameter": 0.5,
-        "via_drill": 0.3
       }
     ]
   },
@@ -57,7 +34,7 @@
   },
   "sheets": [
     [
-      "41efa38e-df5e-5246-b359-c16904ceb004",
+      "78b8b173-99ef-5cce-bda0-1f5bbea9d8e8",
       "Root"
     ]
   ]
